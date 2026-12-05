@@ -2,10 +2,10 @@
 import { useEffect, useState } from "react";
 
 const cast = [
-  {name:"Tanjiro Kamado",kanji:"竈門 炭治郎",role:"THE KIND-HEARTED SWORDSMAN",desc:"A gentle soul carrying an unbreakable resolve. His compassion is as sharp as his blade.",color:"#e52820",image:"/images/tanjiro-hero.webp"},
-  {name:"Nezuko Kamado",kanji:"竈門 禰豆子",role:"THE AWAKENED DEMON",desc:"A fierce protector whose humanity remains bright, even in the darkest moments.",color:"#d96a9a",image:"/images/tanjiro-hero.webp"},
-  {name:"Zenitsu Agatsuma",kanji:"我妻 善逸",role:"THUNDER BREATHING",desc:"Fear and courage exist side by side. When it matters most, thunder answers.",color:"#d8a52b",image:"/images/tanjiro-hero.webp"},
-  {name:"Inosuke Hashibira",kanji:"嘴平 伊之助",role:"BEAST BREATHING",desc:"Instinct, speed and wild determination. A fighter who refuses to be contained.",color:"#6b9e9b",image:"/images/tanjiro-hero.webp"}
+  {name:"Tanjiro Kamado",kanji:"竈門 炭治郎",role:"THE KIND-HEARTED SWORDSMAN",desc:"A gentle soul carrying an unbreakable resolve. His compassion is as sharp as his blade.",color:"#e52820",image:"/images/tanjiro-hero.svg"},
+  {name:"Nezuko Kamado",kanji:"竈門 禰豆子",role:"THE AWAKENED DEMON",desc:"A fierce protector whose humanity remains bright, even in the darkest moments.",color:"#d96a9a",image:"/images/tanjiro-hero.svg"},
+  {name:"Zenitsu Agatsuma",kanji:"我妻 善逸",role:"THUNDER BREATHING",desc:"Fear and courage exist side by side. When it matters most, thunder answers.",color:"#d8a52b",image:"/images/tanjiro-hero.svg"},
+  {name:"Inosuke Hashibira",kanji:"嘴平 伊之助",role:"BEAST BREATHING",desc:"Instinct, speed and wild determination. A fighter who refuses to be contained.",color:"#6b9e9b",image:"/images/tanjiro-hero.svg"}
 ];
 const hashira = [
   {n:"01 / 水",symbol:"水",style:"WATER BREATHING",name:"Giyu Tomioka",kind:"water"},
@@ -42,6 +42,6 @@ export default function Home(){
     <section className="story" id="story"><div className="kicker">02 / THE PURPOSE <i/></div><div className="story-grid"><h2>EVERY BLADE<br/><em>HAS A STORY.</em></h2><div><p>In a world where darkness moves after sunset, a new generation of swordsmen rises. This archive is a tribute to the characters, the craft, and the moments that make their journey unforgettable.</p><small>A FAN-MADE VISUAL ARCHIVE — NOT AN OFFICIAL WEBSITE</small></div></div><footer><span>THE JOURNEY CONTINUES</span><span>鬼滅の刃</span></footer></section>
     <section className="hashira" id="hashira"><div className="kicker">03 / THE CORPS <i/></div><div className="hashira-head"><div><p className="eyebrow">THE ONES WHO STAND AGAINST THE NIGHT</p><h2>THE <em>HASHIRA.</em></h2></div><p>Strength takes many forms.<br/>Every path has its own discipline.</p></div><div className="cards">{hashira.map(h=><article className={"pillar "+h.kind} key={h.name}><small>{h.n}</small><strong>{h.symbol}</strong><div><label>{h.style}</label><h3>{h.name}</h3></div><b>↗</b></article>)}</div></section>
     <footer className="site-footer"><a className="brand" href="#"><b>鬼</b><span>KIMETSU <i>/ ARCHIVE</i></span></a><small>MADE FOR THE LOVE OF THE STORY</small><a href="#characters">BACK TO TOP ↑</a></footer>
-    <div className="cursor" style={{transform:`translate3d(${cursor.x}px,${cursor.y}px,0)`,opacity:cursor.show&&!reduce?1:0}}><img src="/images/tanjiro-hero.webp" alt=""/><span>鬼</span></div>
+    <div className="cursor" style={{transform:`translate3d(${cursor.x}px,${cursor.y}px,0)`,opacity:cursor.show&&!reduce?1:0}}><img src="/images/tanjiro-hero.svg" alt=""/><span>鬼</span></div>
   </main>
 }
