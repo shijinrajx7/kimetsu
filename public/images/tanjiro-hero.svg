@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1300">
+<defs><radialGradient id="bg"><stop stop-color="#6d0808"/><stop offset="1" stop-color="#090303"/></radialGradient><linearGradient id="coat" x2="1" y2="1"><stop stop-color="#236d5d"/><stop offset="1" stop-color="#071d1b"/></linearGradient><linearGradient id="blade"><stop stop-color="#ffdc91"/><stop offset=".45" stop-color="#ff3b19"/><stop offset="1" stop-color="#65100b"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="18"/></filter></defs>
+<rect width="900" height="1300" fill="url(#bg)"/>
+<g fill="none" stroke="#ed1714" stroke-linecap="round"><path d="M-80 230 Q330 40 900 310" stroke-width="66" opacity=".8"/><path d="M60 900 Q420 650 980 930" stroke-width="35"/><path d="M220 1250 Q500 800 830 150" stroke-width="22"/></g>
+<g opacity=".4" filter="url(#glow)" stroke="#ff251a" stroke-width="36" fill="none"><path d="M-40 300 Q400 70 900 400"/><path d="M100 1000 Q500 700 950 1000"/></g>
+<g transform="translate(455 625) rotate(-17)">
+<path d="M-210 -310 Q-90 -420 100 -300 L220 40 Q140 190 -60 240 L-235 30Z" fill="url(#coat)" stroke="#74a99b" stroke-width="8"/>
+<path d="M-210 -310 L-80 -230 L-145 -110 L-260 -190Z M-80 -230 L40 -160 L-20 -30 L-145 -110Z M40 -160 L170 -80 L110 45 L-20 -30Z M-145 -110 L-20 -30 L-85 100 L-205 25Z M-20 -30 L110 45 L45 170 L-85 100Z" fill="#071a18" opacity=".85"/>
+<path d="M-120 -320 Q-80 -470 40 -440 Q150 -420 155 -300 L80 -210 L-60 -215Z" fill="#191012" stroke="#a35c42" stroke-width="8"/>
+<ellipse cx="12" cy="-340" rx="98" ry="118" fill="#bd795c"/>
+<path d="M-100 -395 Q-70 -520 80 -475 L150 -375 L70 -410 L-5 -390 L-90 -330Z" fill="#241318"/>
+<path d="M-45 -345 L-12 -340 M40 -340 L72 -347" stroke="#211012" stroke-width="10"/>
+<path d="M-30 -285 Q5 -265 38 -290" stroke="#541b20" stroke-width="8" fill="none"/>
+<path d="M-185 -60 Q-260 90 -330 270 L-250 300 Q-100 180 -20 60" fill="#201619"/>
+<path d="M155 -120 Q280 -40 300 140 L220 190 Q120 40 60 -10" fill="#201619"/>
+<path d="M-250 300 L-310 390 L-245 410 L-170 330" fill="#d7c7bd"/>
+<path d="M-40 190 L70 330 L125 310 L70 160" fill="#d7c7bd"/>
+<path d="M-310 390 L-380 420 L-360 455 L-245 410 M70 330 L40 405 L95 425 L125 310" fill="#161013"/>
+</g>
+<path d="M500 720 L310 1240" stroke="url(#blade)" stroke-width="15" stroke-linecap="round"/><path d="M470 695 L530 715" stroke="#d6b17b" stroke-width="28" stroke-linecap="round"/>
+<text x="65" y="1160" fill="#fff" opacity=".12" font-family="serif" font-size="150">鬼滅</text>
+</svg>
